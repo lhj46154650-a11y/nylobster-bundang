@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lhj46154650-a11y.github.io/nylobster-bundang/sitemap.xml
