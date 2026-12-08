@@ -7,6 +7,18 @@
 <meta name="theme-color" content="#FAF7F2" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0A141F" media="(prefers-color-scheme: dark)">
 <meta name="google-site-verification" content="Q37Vj6dGNMMeqTuTw6BErStkmsLHqePYoYIQIbjGBHc">
+<meta name="description" content="1999년부터 분당 한자리에서. 바닷가재 찜·버터구이·크림구이·칠리구이와 4~24인 프라이빗 룸, 6~80인 단체석. 매일 11:30–22:00 연중무휴.">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="icon" type="image/png" sizes="64x64" href="favicon-64.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="뉴욕바닷가재 분당점">
+<meta property="og:title" content="뉴욕바닷가재 분당점">
+<meta property="og:description" content="1999년부터 분당 한자리에서. 바닷가재 찜·버터구이·크림구이·칠리구이, 프라이빗 룸과 단체석.">
+<meta property="og:image" content="https://lhj46154650-a11y.github.io/nylobster-bundang/og.jpg">
+<meta property="og:url" content="https://lhj46154650-a11y.github.io/nylobster-bundang/">
+<meta name="twitter:card" content="summary_large_image">
 <title>뉴욕바닷가재 분당점</title>
 <style>
 /* ── 토큰 ─────────────────────────────────────────────── */
@@ -86,9 +98,11 @@ a{color:inherit}
   color:var(--ink);
   border-bottom:1px solid var(--line);
 }
-.brand{text-decoration:none;display:flex;flex-direction:column;gap:1px;line-height:1.3}
-.brand b{font-family:var(--font-latin);font-weight:400;font-size:12px;letter-spacing:.19em}
-.brand span{font-size:10.5px;letter-spacing:.14em;opacity:.72}
+.brand{text-decoration:none;display:flex;align-items:center;gap:9px}
+.brand-mark{width:30px;height:30px;flex:0 0 auto;border-radius:50%;background:var(--ivory);box-shadow:0 2px 10px rgba(0,0,0,.22)}
+.brand-txt{display:flex;flex-direction:column;gap:1px;line-height:1.3;min-width:0}
+.brand-txt b{font-family:var(--font-latin);font-weight:400;font-size:12px;letter-spacing:.19em}
+.brand-txt span{font-size:10.5px;letter-spacing:.14em;opacity:.72}
 .topnav{display:none;gap:26px;font-size:12.5px;letter-spacing:.06em}
 .topnav a{text-decoration:none;opacity:.82;padding:4px 0;border-bottom:1px solid transparent;transition:.25s}
 .topnav a:hover{opacity:1;border-bottom-color:var(--gold)}
@@ -116,8 +130,16 @@ a{color:inherit}
   padding:calc(var(--bar) + 26px) var(--pad) calc(clamp(26px,6vw,48px) + 82px + env(safe-area-inset-bottom));
   color:#F7F2E8;
 }
-.seal{width:74px;height:74px;color:var(--gold-soft);margin-bottom:20px;opacity:.95}
-.seal svg{width:100%;height:100%;display:block}
+.seal{width:82px;height:82px;margin-bottom:20px;border-radius:50%;overflow:hidden;background:var(--ivory);box-shadow:0 10px 30px -12px rgba(0,0,0,.6)}
+.seal img{width:100%;height:100%;object-fit:cover;display:block}
+
+/* ── 12월 블록 ───────────────────────────────────────── */
+.dec{margin-top:26px;display:grid;border:1px solid var(--line);background:var(--surface)}
+.dec-photo{margin:0;overflow:hidden}
+.dec-photo img{width:100%;height:100%;aspect-ratio:4/5;object-fit:cover}
+.dec-copy{padding:22px 20px 24px}
+.dec-h{margin:4px 0 10px;font-family:var(--font-display);font-weight:600;font-size:clamp(19px,4.8vw,23px);line-height:1.42;letter-spacing:-.02em}
+.dec-copy .p{margin:0;font-size:13.5px}
 .kicker{
   margin:0 0 14px;font-family:var(--font-latin);font-size:10px;letter-spacing:.32em;
   color:var(--gold-soft);text-transform:uppercase;
@@ -368,6 +390,8 @@ a{color:inherit}
   padding:38px 0 calc(30px);border-top:1px solid var(--line-soft);
   background:var(--bg);
 }
+.fbrand-row{display:flex;align-items:center;gap:12px}
+.foot-mark{width:40px;height:40px;flex:0 0 auto;border-radius:50%;background:var(--ivory)}
 .foot .fbrand{font-family:var(--font-latin);font-size:12px;letter-spacing:.24em;color:var(--gold)}
 .foot .fbrand span{display:block;font-family:var(--font-body);font-size:10.5px;letter-spacing:.16em;color:var(--muted);margin-top:5px}
 .foot address{
@@ -404,6 +428,8 @@ a{color:inherit}
   .quick-i:last-child{padding-right:var(--pad);padding-bottom:20px}
   .strip figure{flex:0 0 34%}
   .pair{grid-template-columns:1fr 1fr}
+  .dec{grid-template-columns:.82fr 1.18fr;align-items:stretch}
+  .dec-copy{padding:30px 30px 32px}
 }
 @media (min-width:860px){
   :root{--bar:64px}
@@ -418,7 +444,7 @@ a{color:inherit}
   .two-col{grid-template-columns:1fr 1fr;gap:52px}
   .spaces{columns:2;column-gap:52px;border-top:0}
   .strip{overflow:visible;flex-wrap:wrap}
-  .strip figure{flex:1 1 calc(33.333% - 7px);max-width:none}
+  .strip figure{flex:1 1 calc(25% - 7.5px);max-width:none}
   .visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
   .parking{margin-top:0}
   .foot-in{display:flex;justify-content:space-between;align-items:flex-end;gap:40px}
@@ -435,7 +461,10 @@ a{color:inherit}
 <body>
 
 <header class="topbar" id="topbar">
-  <a class="brand" href="#top"><b>NEW YORK LOBSTER</b><span>뉴욕바닷가재 · 분당</span></a>
+  <a class="brand" href="#top">
+    <img class="brand-mark" src="logo-192.png" width="30" height="30" alt="">
+    <span class="brand-txt"><b>NEW YORK LOBSTER</b><span>뉴욕바닷가재 · 분당</span></span>
+  </a>
   <nav class="topnav" aria-label="주요 메뉴">
     <a href="#story">매장</a>
     <a href="#menu">메뉴</a>
@@ -452,22 +481,11 @@ a{color:inherit}
 
   <!-- ── 히어로 ── -->
   <section class="hero">
-    <img class="hero-img" src="hero.jpg" alt="뉴욕바닷가재 분당점 상차림 — 바닷가재 요리와 하우스와인" width="560" height="560">
+    <img class="hero-img" src="hero.jpg" srcset="hero-1200.jpg 1100w, hero.jpg 1920w" sizes="100vw" alt="뉴욕바닷가재 분당점 상차림 — 바닷가재 코스와 하우스와인이 차려진 테이블" width="1920" height="1200" fetchpriority="high">
     <div class="hero-veil"></div>
     <div class="hero-body">
-      <div class="seal" aria-hidden="true">
-        <svg viewBox="0 0 120 120" role="presentation" xmlns:xlink="http://www.w3.org/1999/xlink">
-          <defs>
-            <path id="arc-top" d="M60,60 m-45,0 a45,45 0 0,1 90,0" fill="none"/>
-          </defs>
-          <circle cx="60" cy="60" r="57" fill="none" stroke="currentColor" stroke-width=".9" opacity=".55"/>
-          <circle cx="60" cy="60" r="52" fill="none" stroke="currentColor" stroke-width=".9" opacity=".3"/>
-          <text fill="currentColor" font-family="Bodoni Moda, serif" font-size="7.2" letter-spacing="2.6" opacity=".9">
-            <textPath href="#arc-top" xlink:href="#arc-top" startOffset="50%" text-anchor="middle">NEW YORK LOBSTER · BUNDANG</textPath>
-          </text>
-          <text x="60" y="55" text-anchor="middle" fill="currentColor" font-family="Bodoni Moda, serif" font-size="6" letter-spacing="2.4" opacity=".8">SINCE</text>
-          <text x="60" y="73" text-anchor="middle" fill="currentColor" font-family="Bodoni Moda, serif" font-size="17" letter-spacing="1.2">1999</text>
-        </svg>
+      <div class="seal">
+        <img src="logo-192.png" width="82" height="82" alt="뉴욕바닷가재 엠블럼">
       </div>
 
       <p class="kicker">Fine lobster dining in Bundang</p>
@@ -534,7 +552,7 @@ a{color:inherit}
         </div>
 
         <figure class="frame story-photo">
-          <img src="interior.jpg" alt="창가 테이블에 차려진 바닷가재 코스 요리" width="560" height="373" loading="lazy">
+          <img src="interior.jpg" alt="아치형 창과 원형 조명이 있는 뉴욕바닷가재 분당점 홀" width="1200" height="800" loading="lazy">
           <figcaption><span>DINING ROOM · BUNDANG</span><span>2026</span></figcaption>
         </figure>
       </div>
@@ -610,9 +628,10 @@ a{color:inherit}
             </div>
 
             <div class="strip">
-              <figure><img src="steam.jpg" alt="바닷가재 찜" width="560" height="560" loading="lazy"><figcaption>찜 <span>STEAMED</span></figcaption></figure>
-              <figure><img src="butter.jpg" alt="바닷가재 버터구이" width="560" height="560" loading="lazy"><figcaption>버터구이 <span>BUTTER</span></figcaption></figure>
-              <figure><img src="cream.jpg" alt="바닷가재 크림구이" width="560" height="560" loading="lazy"><figcaption>크림구이 <span>CREAM</span></figcaption></figure>
+              <figure><img src="steam.jpg" alt="바닷가재 찜 — 반으로 갈라 담은 바닷가재" width="900" height="900" loading="lazy"><figcaption>찜 <span>STEAMED</span></figcaption></figure>
+              <figure><img src="butter.jpg" alt="바닷가재 버터구이 — 버터치즈를 올린 바닷가재" width="900" height="900" loading="lazy"><figcaption>버터구이 <span>BUTTER</span></figcaption></figure>
+              <figure><img src="cream.jpg" alt="바닷가재 크림구이 — 크림소스를 입힌 바닷가재" width="900" height="900" loading="lazy"><figcaption>크림구이 <span>CREAM</span></figcaption></figure>
+              <figure><img src="chili.jpg" alt="바닷가재 칠리구이 — 칠리소스로 볶아낸 바닷가재" width="900" height="900" loading="lazy"><figcaption>칠리구이 <span>CHILI</span></figcaption></figure>
             </div>
           </div>
         </div>
@@ -631,7 +650,7 @@ a{color:inherit}
                 <p class="note" style="margin-top:14px">점심특선은 평일에 한해 제공됩니다.</p>
               </div>
               <figure class="frame">
-                <img src="plate.jpg" alt="바닷가재 반마리 요리" width="560" height="560" loading="lazy">
+                <img src="plate.jpg" alt="버터를 올려 구운 바닷가재" width="1000" height="1000" loading="lazy">
                 <figcaption><span>LUNCH SPECIAL</span><span>HALF LOBSTER</span></figcaption>
               </figure>
             </div>
@@ -661,8 +680,17 @@ a{color:inherit}
       </ul>
 
       <div class="pair">
-        <figure><img src="table.jpg" alt="바닷가재 요리와 와인이 차려진 테이블" width="560" height="373" loading="lazy"></figure>
-        <figure><img src="feast.jpg" alt="여러 접시로 차려진 바닷가재 만찬" width="560" height="373" loading="lazy"></figure>
+        <figure><img src="table.jpg" alt="원형 조명 아래 길게 놓인 단체석 테이블" width="1200" height="800" loading="lazy"></figure>
+        <figure><img src="feast.jpg" alt="창가 테이블에 여러 접시로 차려진 연회 상차림" width="1100" height="733" loading="lazy"></figure>
+      </div>
+
+      <div class="dec">
+        <figure class="dec-photo"><img src="december.jpg" alt="크리스마스 트리와 조명으로 꾸민 매장 홀" width="900" height="1125" loading="lazy"></figure>
+        <div class="dec-copy">
+          <p class="block-label" style="margin-bottom:0">December</p>
+          <h3 class="dec-h">12월, 연말 모임은<br>트리 아래에서</h3>
+          <p class="p">크리스마스 트리와 조명으로 홀을 꾸몄습니다. 12월 방문 고객께는 <strong>하우스와인을 무제한</strong>으로 드립니다. 단체석과 프라이빗 룸은 미리 전화로 예약해 주세요.</p>
+        </div>
       </div>
     </div>
   </section>
@@ -714,7 +742,10 @@ a{color:inherit}
   <footer class="foot">
     <div class="wrap foot-in">
       <div>
-        <div class="fbrand">NEW YORK LOBSTER<span>BUNDANG · SINCE 1999</span></div>
+        <div class="fbrand-row">
+          <img class="foot-mark" src="logo-192.png" width="40" height="40" alt="">
+          <div class="fbrand">NEW YORK LOBSTER<span>BUNDANG · SINCE 1999</span></div>
+        </div>
         <address>
           뉴욕바닷가재 · 사업자등록번호 871-11-02143<br>
           경기도 성남시 분당구 분당로343번길 6-8, 1층<br>
