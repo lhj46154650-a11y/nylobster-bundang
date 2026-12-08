@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<title>mobile preview (temporary)</title>
+<style>
+  body{margin:0;background:#222;font-family:system-ui,sans-serif;color:#ddd}
+  .row{display:flex;gap:14px;padding:12px}
+  .col{flex:0 0 auto}
+  .cap{font-size:12px;padding:4px 2px;color:#9fd}
+  iframe{width:390px;height:820px;border:0;background:#fff;border-radius:8px}
+</style>
+</head>
+<body>
+<div class="row">
+  <div class="col"><div class="cap">① 메뉴 단품 (사진 띠)</div><iframe id="fa" src="./?q=1#menu"></iframe></div>
+  <div class="col"><div class="cap">② 메뉴 단품 (띠 스크롤 후)</div><iframe id="fb" src="./?q=2#menu"></iframe></div>
+  <div class="col"><div class="cap">③ 히어로 (#top)</div><iframe src="./?q=3#top"></iframe></div>
+  <div class="col"><div class="cap">④ 공간·연회 (#space)</div><iframe src="./?q=4#space"></iframe></div>
+</div>
+<script>
+  function setup(id, scrolled){
+    var f = document.getElementById(id);
+    f.addEventListener('load', function(){
+      try{
+        var d = f.contentDocument, w = f.contentWindow;
+        d.getElementById('tab-single').click();
+        d.querySelectorAll('img[loading="lazy"]').forEach(function(i){ i.loading='eager'; i.referrerPolicy='no-referrer'; });
+        setTimeout(function(){
+          var strip = d.querySelector('.strip');
+          var y = strip.getBoundingClientRect().top + w.scrollY - 150;
+          w.scrollTo({top:y, behavior:'instant'});
+          if(scrolled){ strip.scrollLeft = 240; }
+        }, 400);
+      }catch(e){ document.title = 'err:'+e.message; }
+    });
+  }
+  setup('fa', false);
+  setup('fb', true);
+</script>
+</body>
+</html>
